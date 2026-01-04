@@ -1,0 +1,111 @@
+/* Background same as start page */
+body{
+    margin:0;
+    padding:0;
+    font-family:'Inter',sans-serif;
+    background:linear-gradient(135deg,#220044,#4e0099,#b300ff);
+    background-size:300% 300%;
+    animation:bgmove 12s infinite alternate;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+}
+
+@keyframes bgmove{
+    0%{background-position:left top;}
+    50%{background-position:center;}
+    100%{background-position:right bottom;}
+}
+
+/* Main Quiz Card */
+.quiz-container{
+    width:520px;
+    background:rgba(255,255,255,0.14);
+    backdrop-filter:blur(18px);
+    padding:38px 40px;
+    border-radius:22px;
+    text-align:center;
+    box-shadow:0 0 40px rgba(0,0,0,.45);
+}
+
+/* Question section */
+#questionNumber{
+    font-size:15px;
+    font-weight:600;
+    color:#ffe6ff;
+    margin-bottom:6px;
+    text-align:left;
+}
+
+#questionText{
+    font-size:22px;
+    font-weight:700;
+    color:#ffffff;
+    margin-bottom:22px;
+}
+
+/* Options */
+.option-btn{
+    width:100%;
+    padding:14px;
+    margin:9px 0;
+    font-size:16px;
+    border:none;
+    border-radius:12px;
+    cursor:pointer;
+    background:rgba(255,255,255,.75);
+    color:#250052;
+    transition:.25s;
+}
+.option-btn:hover{
+    background:white;
+    transform:scale(1.03);
+}
+
+/* Highlight correct/wrong */
+.correct{
+    background:#44ff92 !important;
+    color:#003e18 !important;
+    transform:scale(1.06);
+    box-shadow:0 0 15px #44ff92;
+}
+.wrong{
+    background:#ff4e6e !important;
+    color:#4b000d !important;
+    box-shadow:0 0 15px #ff4e6e;
+}
+
+/* Disable option when answered */
+.disabled{opacity:.55;pointer-events:none;}
+
+/* Next Button */
+#nextBtn{
+    margin-top:18px;
+    width:170px;
+    font-size:18px;
+    font-weight:700;
+    background:linear-gradient(90deg,#7a00ff,#b300ff);
+    color:white;
+    padding:13px;
+    border-radius:12px;
+    border:none;
+    cursor:pointer;
+    transition:.3s;
+}
+#nextBtn:hover:not(.disabled){
+    transform:scale(1.07);
+    filter:brightness(1.18);
+}
+#nextBtn.disabled{
+    opacity:.5;
+    pointer-events:none;
+}
+
+
+
+
+  
+  
+  
